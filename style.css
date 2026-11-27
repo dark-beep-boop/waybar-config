@@ -67,7 +67,6 @@ window#waybar.hidden {
 #cpu,
 #disk,
 #memory,
-#mode,
 #mpd,
 #network,
 #pulseaudio,
@@ -116,7 +115,7 @@ window#waybar.hidden {
  */
 #battery {
   /*font-size: 22px;*/
-  padding: 0 9px 0 8px;
+  padding: 0 12px 0 8px;
 }
 
 #battery.warning {
@@ -214,6 +213,7 @@ window#waybar.hidden {
 #mode {
   background-color: @bg1;
   color: @fg;
+  padding: 0 8px 0 8px;
 }
 
 /*
