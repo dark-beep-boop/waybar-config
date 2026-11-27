@@ -130,7 +130,7 @@
     "modules-center": ["idle_inhibitor"],
     "modules-right": ["cpu", "memory", "temperature", "backlight", "custom/spacer"],
     "sway/mode": {
-      "format": "<span style=\"italic\">{}"
+      "format": "<span style=\"italic\">{}</span>"
     },
     "idle_inhibitor": {
       "format": "{icon}",

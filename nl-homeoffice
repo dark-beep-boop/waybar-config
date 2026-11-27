@@ -6,7 +6,7 @@
     "margin": 0,
 
     // Where to show the bar
-    "output": ["DP-6"],
+    "output": ["eDP-1"],
 
     // Choose the order of the modules
     "modules-left": ["custom/spacer", "clock", "custom/banner"],
@@ -123,14 +123,14 @@
     "margin": 0,
 
     // Where to show the bar
-    "output": ["DP-6"],
+    "output": ["eDP-1"],
 
     // Choose the order of the modules
     "modules-left": ["custom/spacer", "tray", "sway/mode", "custom/media"],
     "modules-center": ["idle_inhibitor"],
     "modules-right": ["cpu", "memory", "temperature", "backlight", "custom/spacer"],
     "sway/mode": {
-      "format": "<span style=\"italic\">{}"
+      "format": "<span style=\"italic\">{}</span>"
     },
     "idle_inhibitor": {
       "format": "{icon}",
